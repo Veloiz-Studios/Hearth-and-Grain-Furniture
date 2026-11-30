@@ -1,6 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
+import { WhatsAppFloat } from "@/components/layout/WhatsAppFloat";
 
 const serifFont = Cormorant_Garamond({
   subsets: ["latin"],
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
     template: "%s | Hearth & Grain",
   },
   description:
-    "Thoughtfully selected furniture for beautiful, comfortable and inspiring living spaces. Explore contemporary living, bedroom, dining, and custom home furnishing.",
+    "Thoughtfully selected furniture for beautiful, comfortable and inspiring living spaces. Explore contemporary living, bedroom, dining, and custom home furnishing in Pune.",
   keywords: [
     "premium furniture",
     "furniture showroom",
@@ -32,7 +35,7 @@ export const metadata: Metadata = {
     "dining tables",
     "sofas",
     "interior styling",
-    "Pune furniture",
+    "Pune furniture showroom",
   ],
   authors: [{ name: "Veloiz Studios", url: "https://veloiz.com" }],
   creator: "Veloiz Studios",
@@ -67,8 +70,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${serifFont.variable} ${sansFont.variable}`}>
-      <body className="min-h-screen flex flex-col antialiased selection:bg-walnut selection:text-white">
-        {children}
+      <body className="min-h-screen flex flex-col antialiased bg-ivory text-espresso selection:bg-walnut selection:text-white">
+        <Navbar />
+        <div className="flex-1 pt-[72px] sm:pt-[82px]">{children}</div>
+        <Footer />
+        <WhatsAppFloat />
       </body>
     </html>
   );
