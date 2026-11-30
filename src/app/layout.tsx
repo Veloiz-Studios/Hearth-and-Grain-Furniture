@@ -20,7 +20,7 @@ const sansFont = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hearthandgrain.veloiz.com"),
+  metadataBase: new URL("https://hearthandgrain.veloizstudios.in"),
   title: {
     default: "Hearth & Grain | Premium Furniture Showroom",
     template: "%s | Hearth & Grain",
@@ -37,12 +37,12 @@ export const metadata: Metadata = {
     "interior styling",
     "Pune furniture showroom",
   ],
-  authors: [{ name: "Veloiz Studios", url: "https://veloiz.com" }],
+  authors: [{ name: "Veloiz Studios", url: "https://veloizstudios.in" }],
   creator: "Veloiz Studios",
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://hearthandgrain.veloiz.com",
+    url: "https://hearthandgrain.veloizstudios.in",
     siteName: "Hearth & Grain Furniture",
     title: "Hearth & Grain | Premium Furniture Showroom",
     description:

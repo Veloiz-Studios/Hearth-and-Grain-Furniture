@@ -177,4 +177,4 @@ The static website files are generated inside the **`out/`** directory.
 
 ## ⚖️ Attribution
 
-Concept demonstration project designed and developed by **[Veloiz Studios](https://veloiz.com)**.
+Concept demonstration project designed and developed by **[Veloiz Studios](https://veloizstudios.in)**.

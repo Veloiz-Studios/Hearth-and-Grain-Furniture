@@ -7,7 +7,7 @@ export const siteConfig: SiteConfig = {
     "Thoughtfully selected furniture for beautiful, comfortable and inspiring living spaces.",
   description:
     "Explore timeless, modern furniture collections crafted for everyday comfort and refined living. Premium showroom concept in Pune.",
-  url: "https://hearthandgrain.veloiz.com",
+  url: "https://hearthandgrain.veloizstudios.in",
   contact: {
     // Set to your actual WhatsApp digits with country code (e.g., '919876543210')
     // Leave blank ("") to trigger the elegant Demo Configuration alert modal
@@ -36,6 +36,6 @@ export const siteConfig: SiteConfig = {
   agency: {
     name: "Veloiz Studios",
     tagline: "Concept Website by Veloiz Studios",
-    url: "https://veloiz.com",
+    url: "https://veloizstudios.in",
   },
 };
