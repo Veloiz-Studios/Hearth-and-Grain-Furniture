@@ -8,19 +8,19 @@ const SHOWCASES = [
   {
     title: "Contemporary Living Room",
     subtitle: "Tactile Belgian linens, natural light, and sculpted walnut tables.",
-    image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=75",
     link: "/collections?filter=sofas-seating",
   },
   {
     title: "Minimal Serene Bedroom",
     subtitle: "Low platform white oak beds accented with warm earthy neutrals.",
-    image: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=75",
     link: "/collections?filter=beds-bedroom",
   },
   {
     title: "Elegant Gathering Dining",
     subtitle: "Handcrafted solid American walnut tables celebrating organic grain.",
-    image: "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=800&q=75",
     link: "/collections?filter=dining",
   },
 ];
@@ -66,13 +66,13 @@ export function LifestyleShowcase() {
                 <div className="absolute inset-0 bg-gradient-to-t from-espresso via-espresso/30 to-transparent opacity-80 group-hover:opacity-90 transition-opacity" />
 
                 <div className="absolute bottom-6 left-6 right-6 text-white">
-                  <span className="text-[10px] uppercase tracking-[0.25em] text-sand font-sans block mb-1">
+                  <span className="text-xs uppercase tracking-[0.25em] text-sand font-sans block mb-1">
                     Room Vignette
                   </span>
                   <h3 className="font-serif text-2xl font-medium tracking-tight text-white mb-2">
                     {item.title}
                   </h3>
-                  <p className="text-xs text-sand/80 font-sans leading-relaxed mb-4">
+                  <p className="text-xs text-sand/90 font-sans leading-relaxed mb-4">
                     {item.subtitle}
                   </p>
 

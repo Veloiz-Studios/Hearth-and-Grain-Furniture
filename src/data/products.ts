@@ -10,8 +10,8 @@ export const PRODUCTS: Product[] = [
     description:
       "Deep-seated contemporary silhouette wrapped in tactile textured Belgian linen with feather-blend down cushions and a kiln-dried walnut plinth base.",
     priceNote: "Enquire for Price",
-    image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=80",
-    lifestyleImage: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=700&q=75",
+    lifestyleImage: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=75",
     specifications: [
       { label: "Upholstery", value: "Premium Textured Belgian Linen" },
       { label: "Frame", value: "FSC-Certified Solid Kiln-Dried Hardwood" },
@@ -29,8 +29,8 @@ export const PRODUCTS: Product[] = [
     description:
       "Sculptural curved armchair offering generous lumbar support, dressed in warm bouclé upholstery with solid espresso-stained ash legs.",
     priceNote: "Enquire for Price",
-    image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1200&q=80",
-    lifestyleImage: "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=700&q=75",
+    lifestyleImage: "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=900&q=75",
     specifications: [
       { label: "Upholstery", value: "Textured Cream Bouclé Fabric" },
       { label: "Legs", value: "Solid Ash with Espresso Finish" },
@@ -47,8 +47,8 @@ export const PRODUCTS: Product[] = [
     description:
       "A modular conversational sectional designed for relaxed modern living, featuring wide track arms and tailored blind-tufted cushions.",
     priceNote: "Enquire for Price",
-    image: "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=1200&q=80",
-    lifestyleImage: "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=700&q=75",
+    lifestyleImage: "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=900&q=75",
     specifications: [
       { label: "Configuration", value: "Left or Right Facing Modular Chaise" },
       { label: "Fabric", value: "Performance Chenille Blend (Stain-Resistant)" },
@@ -67,8 +67,8 @@ export const PRODUCTS: Product[] = [
     description:
       "Low-profile Japanese-inspired platform bed constructed from sustainably harvested solid white oak with integrated floating nightstand shelves.",
     priceNote: "Enquire for Price",
-    image: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1200&q=80",
-    lifestyleImage: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=700&q=75",
+    lifestyleImage: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=75",
     specifications: [
       { label: "Wood", value: "Select Solid White Oak with Natural Matte Wax" },
       { label: "Headboard", value: "Slanted Solid Wood Support Plank" },
@@ -85,8 +85,8 @@ export const PRODUCTS: Product[] = [
     description:
       "Tailored wingback headboard with hand-folded vertical fluting, upholstered in matte moss-toned architectural velvet.",
     priceNote: "Enquire for Price",
-    image: "https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=1200&q=80",
-    lifestyleImage: "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1540518614846-7ede433c4550?auto=format&fit=crop&w=700&q=75",
+    lifestyleImage: "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=75",
     specifications: [
       { label: "Headboard Style", value: "Architectural Vertical Channel Tufting" },
       { label: "Fabric", value: "Matte Cotton Velvet" },
@@ -105,8 +105,8 @@ export const PRODUCTS: Product[] = [
     description:
       "An heirloom dining table celebrating the organic beauty of walnut wood with chamfered reverse-bevel edges and sculptural trestle legs.",
     priceNote: "Enquire for Price",
-    image: "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1200&q=80",
-    lifestyleImage: "https://images.unsplash.com/photo-1615066390971-03e4e1c36ddf?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=700&q=75",
+    lifestyleImage: "https://images.unsplash.com/photo-1615066390971-03e4e1c36ddf?auto=format&fit=crop&w=900&q=75",
     specifications: [
       { label: "Material", value: "Solid American Black Walnut" },
       { label: "Capacity", value: "Comfortably seats 8–10 guests" },
@@ -123,8 +123,8 @@ export const PRODUCTS: Product[] = [
     description:
       "Hand-woven natural rattan cane backrest paired with a curved steam-bent oak frame and a softly padded linen seat.",
     priceNote: "Enquire for Price",
-    image: "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=1200&q=80",
-    lifestyleImage: "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=700&q=75",
+    lifestyleImage: "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=900&q=75",
     specifications: [
       { label: "Backrest", value: "Octagonal Natural Hand-Woven Cane" },
       { label: "Frame", value: "Kiln-Dried European White Oak" },
@@ -143,8 +143,8 @@ export const PRODUCTS: Product[] = [
     description:
       "Precision-milled vertical fluting along seamless full-height doors, concealed soft-close hinges, and integrated warm LED interior illumination.",
     priceNote: "Enquire for Price",
-    image: "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1200&q=80",
-    lifestyleImage: "https://images.unsplash.com/photo-1558997519-83ea9252def8?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=700&q=75",
+    lifestyleImage: "https://images.unsplash.com/photo-1558997519-83ea9252def8?auto=format&fit=crop&w=900&q=75",
     specifications: [
       { label: "Exterior", value: "Matte Warm Sand Lacquer with Fluted Ash Detail" },
       { label: "Interior", value: "Natural Linen Melamine with Solid Wood Rails" },
@@ -161,8 +161,8 @@ export const PRODUCTS: Product[] = [
     description:
       "Horizontal four-bay sideboard with continuous grain matching across all cabinet fronts, elevated on solid architectural metal sled legs.",
     priceNote: "Enquire for Price",
-    image: "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=1200&q=80",
-    lifestyleImage: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=700&q=75",
+    lifestyleImage: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=75",
     specifications: [
       { label: "Wood", value: "Natural Crown-Cut Walnut Veneer & Solid Edging" },
       { label: "Doors", value: "Push-latch acoustic-damped front panels" },
@@ -181,8 +181,8 @@ export const PRODUCTS: Product[] = [
     description:
       "Slatted tambour sliding doors that permit infrared remote signals while neatly concealing entertainment devices and soundbars.",
     priceNote: "Enquire for Price",
-    image: "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=1200&q=80",
-    lifestyleImage: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=700&q=75",
+    lifestyleImage: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=75",
     specifications: [
       { label: "Construction", value: "Solid Ash Tambour Front with Oak Body" },
       { label: "Storage", value: "Adjustable central shelf with cord organizer" },
@@ -201,8 +201,8 @@ export const PRODUCTS: Product[] = [
     description:
       "Organic duo comprising a honed unfilled Italian travertine stone podium and an offset tempered smoked bronze glass round coffee table.",
     priceNote: "Enquire for Price",
-    image: "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=1200&q=80",
-    lifestyleImage: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=700&q=75",
+    lifestyleImage: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=75",
     specifications: [
       { label: "Stone", value: "Honed Roman Travertine" },
       { label: "Glass", value: "10mm Heavy Tempered Smoked Bronze Glass" },
@@ -219,8 +219,8 @@ export const PRODUCTS: Product[] = [
     description:
       "Subtle statement coffee table featuring a sculptural drum base encircled with delicate fluting and a flush natural stone top.",
     priceNote: "Enquire for Price",
-    image: "https://images.unsplash.com/photo-1532372320572-cda25653a26d?auto=format&fit=crop&w=1200&q=80",
-    lifestyleImage: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1532372320572-cda25653a26d?auto=format&fit=crop&w=700&q=75",
+    lifestyleImage: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=75",
     specifications: [
       { label: "Material", value: "Fluted Engineered Hardwood with Stone Insert" },
       { label: "Diameter", value: "90 cm Round Profile" },
@@ -239,8 +239,8 @@ export const PRODUCTS: Product[] = [
     description:
       "Architectural executive desk with leather blotter inset, dual felt-lined pencil drawers, and discreet integrated wireless charging surface.",
     priceNote: "Enquire for Price",
-    image: "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
-    lifestyleImage: "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=700&q=75",
+    lifestyleImage: "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=900&q=75",
     specifications: [
       { label: "Wood", value: "American Walnut with Beveled Solid Edging" },
       { label: "Worktop", value: "Full-Grain Italian Saddle Leather Inlay" },
@@ -257,8 +257,8 @@ export const PRODUCTS: Product[] = [
     description:
       "Graceful ergonomic silhouette clad in supple saddle-brown top-grain leather with pneumatic height adjustment and polished bronze casters.",
     priceNote: "Enquire for Price",
-    image: "https://images.unsplash.com/photo-1580481077195-73ab013f3367?auto=format&fit=crop&w=1200&q=80",
-    lifestyleImage: "https://images.unsplash.com/photo-1593062096033-9a26b09da705?auto=format&fit=crop&w=1400&q=80",
+    image: "https://images.unsplash.com/photo-1580481077195-73ab013f3367?auto=format&fit=crop&w=700&q=75",
+    lifestyleImage: "https://images.unsplash.com/photo-1593062096033-9a26b09da705?auto=format&fit=crop&w=900&q=75",
     specifications: [
       { label: "Leather", value: "Full Top-Grain Saddle Brown Aniline Leather" },
       { label: "Base", value: "5-Star Heavy Bronze Cast Alloy" },

@@ -76,6 +76,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${serifFont.variable} ${sansFont.variable}`}>
+      <head>
+        <link rel="preconnect" href="https://images.unsplash.com" />
+        <link rel="dns-prefetch" href="https://images.unsplash.com" />
+      </head>
       <body className="min-h-screen flex flex-col antialiased bg-ivory text-espresso selection:bg-walnut selection:text-white">
         <Navbar />
         <div className="flex-1 pt-[72px] sm:pt-[82px]">{children}</div>

@@ -115,7 +115,7 @@ function CollectionsContent() {
                   >
                     {filter.label}
                     {filter.id !== "all" && (
-                      <span className="ml-1.5 text-[10px] opacity-75">
+                      <span className="ml-1.5 text-xs opacity-75">
                         ({PRODUCTS.filter((p) => p.categorySlug === filter.id).length})
                       </span>
                     )}

@@ -47,10 +47,10 @@ export function IntroSection() {
           <div className="lg:col-span-5">
             <div className="relative aspect-[4/5] w-full rounded-sm overflow-hidden bg-beige/40 shadow-card border border-sand/40">
               <Image
-                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=75"
                 alt="Architectural living room styled with Hearth & Grain natural linen sofa and walnut accents"
                 fill
-                sizes="(max-width: 1024px) 100vw, 40vw"
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 40vw"
                 className="object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-espresso/40 via-transparent to-transparent" />

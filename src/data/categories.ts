@@ -17,7 +17,7 @@ export const HOME_CATEGORIES: Category[] = [
     slug: "living-room",
     name: "Living Room",
     shortDesc: "Comfort-crafted sofas, statement coffee tables, and media lounges.",
-    image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=75",
     collectionFilters: ["sofas-seating", "tv-units", "coffee-tables"],
   },
   {
@@ -25,7 +25,7 @@ export const HOME_CATEGORIES: Category[] = [
     slug: "bedroom",
     name: "Bedroom",
     shortDesc: "Quiet luxury beds, upholstered headboards, and nightstands.",
-    image: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=600&q=75",
     collectionFilters: ["beds-bedroom"],
   },
   {
@@ -33,7 +33,7 @@ export const HOME_CATEGORIES: Category[] = [
     slug: "dining-room",
     name: "Dining Room",
     shortDesc: "Solid hardwood dining tables and sculptural cushioned seating.",
-    image: "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=600&q=75",
     collectionFilters: ["dining"],
   },
   {
@@ -41,7 +41,7 @@ export const HOME_CATEGORIES: Category[] = [
     slug: "storage",
     name: "Wardrobes & Storage",
     shortDesc: "Seamless architectural wardrobes, credenzas, and custom cabinetry.",
-    image: "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=600&q=75",
     collectionFilters: ["storage-wardrobes"],
   },
   {
@@ -49,7 +49,7 @@ export const HOME_CATEGORIES: Category[] = [
     slug: "office-furniture",
     name: "Office Furniture",
     shortDesc: "Ergonomic executive desks, shelving, and leather study chairs.",
-    image: "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=600&q=75",
     collectionFilters: ["office"],
   },
 ];
