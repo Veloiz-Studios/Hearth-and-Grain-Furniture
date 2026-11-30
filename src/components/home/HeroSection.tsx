@@ -23,12 +23,13 @@ export function HeroSection() {
         {/* Background Image with warm editorial grade */}
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2000&q=85"
+            src="/images/hero.webp"
             alt="Warm contemporary living room interior with Hearth & Grain designer furniture"
             fill
             priority
-            sizes="100vw"
-            className="object-cover object-center scale-105 animate-pulse-slow brightness-90"
+            fetchPriority="high"
+            sizes="(max-width: 768px) 100vw, 1080px"
+            className="object-cover object-center brightness-90"
           />
           {/* Subtle gradient overlays for contrast and luxury warm mood */}
           <div className="absolute inset-0 bg-gradient-to-r from-espresso/85 via-espresso/50 to-transparent" />

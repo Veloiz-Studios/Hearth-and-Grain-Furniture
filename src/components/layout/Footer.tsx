@@ -83,9 +83,9 @@ export function Footer() {
 
             {/* Column 2: Quick Links (2 cols) */}
             <div className="lg:col-span-2 space-y-4">
-              <h4 className="font-serif text-lg text-white font-medium border-b border-walnut/40 pb-2">
+              <h3 className="font-serif text-lg text-white font-medium border-b border-walnut/40 pb-2">
                 Navigation
-              </h4>
+              </h3>
               <ul className="space-y-2.5 text-sm text-sand/80 font-sans">
                 <li>
                   <Link href="/" className="hover:text-white transition">
@@ -117,9 +117,9 @@ export function Footer() {
 
             {/* Column 3: Furniture Collections (3 cols) */}
             <div className="lg:col-span-3 space-y-4">
-              <h4 className="font-serif text-lg text-white font-medium border-b border-walnut/40 pb-2">
+              <h3 className="font-serif text-lg text-white font-medium border-b border-walnut/40 pb-2">
                 Collections
-              </h4>
+              </h3>
               <ul className="space-y-2 text-sm text-sand/80 font-sans">
                 {COLLECTION_FILTERS.slice(1).map((filter) => (
                   <li key={filter.id}>
@@ -136,9 +136,9 @@ export function Footer() {
 
             {/* Column 4: Showroom & Hours (3 cols) */}
             <div className="lg:col-span-3 space-y-4">
-              <h4 className="font-serif text-lg text-white font-medium border-b border-walnut/40 pb-2">
+              <h3 className="font-serif text-lg text-white font-medium border-b border-walnut/40 pb-2">
                 Showroom
-              </h4>
+              </h3>
               <ul className="space-y-3 text-xs sm:text-sm text-sand/80 font-sans">
                 <li className="flex items-start gap-2.5">
                   <MapPin className="w-4 h-4 text-sand shrink-0 mt-0.5" />
@@ -167,7 +167,7 @@ export function Footer() {
                   <div>
                     <span className="block text-white font-medium">Opening Hours:</span>
                     <span>{siteConfig.contact.hours.weekdays}</span>
-                    <span className="block text-sand/60 text-xs mt-0.5">
+                    <span className="block text-sand/90 text-xs mt-0.5">
                       {siteConfig.contact.hours.weekends}
                     </span>
                   </div>
@@ -177,7 +177,7 @@ export function Footer() {
           </div>
 
           {/* Bottom Bar: Copyright & Agency Attribution */}
-          <div className="pt-8 pb-12 sm:pb-4 sm:pr-28 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sand/70">
+          <div className="pt-8 pb-12 sm:pb-4 sm:pr-28 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sand/90">
             <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-6 text-center sm:text-left">
               <p>
                 &copy; {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
@@ -196,7 +196,7 @@ export function Footer() {
               </p>
             </div>
 
-            <div className="flex items-center space-x-3 text-xs text-sand/70">
+            <div className="flex items-center space-x-3 text-xs text-sand/90">
               <a
                 href={siteConfig.socials.instagram}
                 target="_blank"

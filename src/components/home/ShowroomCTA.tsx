@@ -23,7 +23,7 @@ export function ShowroomCTA() {
         {/* Subtle background texture/image with deep overlay */}
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2000&q=80"
+            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format,compress&fit=crop&w=960&q=65&fm=webp"
             alt="Hearth & Grain showroom interior background"
             fill
             sizes="100vw"
@@ -60,7 +60,7 @@ export function ShowroomCTA() {
 
             <button
               onClick={onWhatsAppClick}
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-sm bg-[#25D366] hover:bg-[#20bd5a] text-white text-base font-sans font-medium transition shadow-md"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-sm bg-[#075E54] hover:bg-[#054c44] text-white text-base font-sans font-semibold transition shadow-md"
             >
               <MessageSquare className="w-5 h-5" />
               <span>Enquire on WhatsApp</span>

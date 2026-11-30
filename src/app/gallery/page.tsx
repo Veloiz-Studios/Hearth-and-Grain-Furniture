@@ -104,7 +104,7 @@ export default function GalleryPage() {
 
                   {/* Top Badge */}
                   <div className="absolute top-3 left-3 z-10">
-                    <span className="px-2.5 py-1 bg-ivory/95 backdrop-blur-sm text-[10px] font-sans font-semibold uppercase tracking-wider text-walnut rounded-sm shadow-sm border border-sand/30">
+                    <span className="px-2.5 py-1 bg-ivory/95 backdrop-blur-sm text-xs font-sans font-semibold uppercase tracking-wider text-walnut rounded-sm shadow-sm border border-sand/30">
                       {item.space}
                     </span>
                   </div>

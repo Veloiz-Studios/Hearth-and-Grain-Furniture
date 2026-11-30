@@ -23,7 +23,7 @@ export default function AboutPage() {
       <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden bg-espresso">
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2000&q=85"
+            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1280&q=75"
             alt="Hearth & Grain furniture studio showroom interior"
             fill
             priority
@@ -77,7 +77,7 @@ export default function AboutPage() {
             <div className="lg:col-span-6">
               <div className="relative aspect-[4/3] sm:aspect-[16/10] w-full rounded-sm overflow-hidden bg-beige/40 shadow-card border border-sand/40">
                 <Image
-                  src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=80"
+                  src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=75"
                   alt="Natural wood craftsmanship and warm living room interior"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -163,7 +163,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             <div className="relative aspect-[4/5] rounded-sm overflow-hidden bg-beige/40">
               <Image
-                src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=700&q=75"
                 alt="Living room linen upholstery and table styling"
                 fill
                 sizes="(max-width: 768px) 100vw, 33vw"
@@ -172,7 +172,7 @@ export default function AboutPage() {
             </div>
             <div className="relative aspect-[4/5] rounded-sm overflow-hidden bg-beige/40">
               <Image
-                src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=700&q=75"
                 alt="Solid walnut dining tabletop grain detail"
                 fill
                 sizes="(max-width: 768px) 100vw, 33vw"
@@ -181,7 +181,7 @@ export default function AboutPage() {
             </div>
             <div className="relative aspect-[4/5] rounded-sm overflow-hidden bg-beige/40">
               <Image
-                src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=700&q=75"
                 alt="Fluted wardrobe storage architectural detail"
                 fill
                 sizes="(max-width: 768px) 100vw, 33vw"

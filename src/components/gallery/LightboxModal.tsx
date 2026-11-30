@@ -118,7 +118,7 @@ export function LightboxModal({
           <div className="w-full mt-4 p-4 sm:p-5 bg-ivory/95 rounded-sm border border-sand/40 text-espresso flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-lg">
             <div>
               <div className="flex items-center gap-2 mb-1">
-                <span className="text-[10px] font-sans font-semibold uppercase tracking-wider text-walnut bg-beige/60 px-2 py-0.5 rounded">
+                <span className="text-xs font-sans font-semibold uppercase tracking-wider text-walnut bg-beige/60 px-2 py-0.5 rounded">
                   {currentItem.space}
                 </span>
                 <span className="text-xs text-espresso/50">

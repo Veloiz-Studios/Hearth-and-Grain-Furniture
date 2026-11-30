@@ -40,7 +40,7 @@ export function ProductCard({ product, onViewDetails }: ProductCardProps) {
 
           {/* Badge */}
           <div className="absolute top-3 left-3 z-10">
-            <span className="inline-block px-2.5 py-1 bg-ivory/95 backdrop-blur-sm text-[10px] font-sans font-semibold tracking-wider uppercase text-walnut rounded-sm shadow-sm border border-sand/30">
+            <span className="inline-block px-2.5 py-1 bg-ivory/95 backdrop-blur-sm text-xs font-sans font-semibold tracking-wider uppercase text-walnut rounded-sm shadow-sm border border-sand/30">
               {product.category}
             </span>
           </div>

@@ -66,7 +66,7 @@ export function Navbar() {
               <span className="font-serif text-2xl sm:text-3xl tracking-tight text-espresso font-semibold group-hover:text-walnut transition-colors">
                 Hearth &amp; Grain
               </span>
-              <span className="text-[10px] sm:text-xs tracking-[0.25em] uppercase text-walnut/80 font-sans font-medium -mt-1">
+              <span className="text-xs tracking-[0.25em] uppercase text-walnut/80 font-sans font-medium -mt-1">
                 Furniture Showroom
               </span>
             </Link>

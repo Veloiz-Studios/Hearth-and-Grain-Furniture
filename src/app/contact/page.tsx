@@ -209,7 +209,7 @@ export default function ContactPage() {
 
                   <button
                     onClick={onDirectWhatsApp}
-                    className="flex items-center justify-center gap-2 py-3 px-4 rounded-sm bg-[#25D366] hover:bg-[#20bd5a] text-xs font-semibold text-white transition shadow-sm"
+                    className="flex items-center justify-center gap-2 py-3 px-4 rounded-sm bg-[#075E54] hover:bg-[#054c44] text-xs font-semibold text-white transition shadow-sm"
                   >
                     <MessageSquare className="w-4 h-4" />
                     <span>WhatsApp Chat</span>
@@ -229,10 +229,10 @@ export default function ContactPage() {
                     <p className="text-xs font-semibold text-espresso">
                       {siteConfig.contact.address.showroom}
                     </p>
-                    <p className="text-[11px] text-espresso/60 max-w-xs mt-1">
+                    <p className="text-xs text-espresso/70 max-w-xs mt-1">
                       {siteConfig.contact.address.area}, {siteConfig.contact.address.city}
                     </p>
-                    <span className="mt-3 text-[10px] tracking-wider uppercase text-walnut/80 bg-white/80 px-2 py-1 rounded border border-sand/40">
+                    <span className="mt-3 text-xs tracking-wider uppercase text-walnut/80 bg-white/80 px-2 py-1 rounded border border-sand/40">
                       Interactive Map Placeholder
                     </span>
                   </div>
