@@ -82,7 +82,7 @@ export default function RootLayout({
         <link
           rel="preload"
           as="image"
-          href="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format,compress&fit=crop&w=960&q=70&fm=webp"
+          href="/images/hero.webp"
           fetchPriority="high"
         />
         <meta

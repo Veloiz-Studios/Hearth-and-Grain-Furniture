@@ -47,7 +47,7 @@ export function IntroSection() {
           <div className="lg:col-span-5">
             <div className="relative aspect-[4/5] w-full rounded-sm overflow-hidden bg-beige/40 shadow-card border border-sand/40">
               <Image
-                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format,compress&fit=crop&w=640&q=70&fm=webp"
+                src="/images/intro.webp"
                 alt="Architectural living room styled with Hearth & Grain natural linen sofa and walnut accents"
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 40vw"

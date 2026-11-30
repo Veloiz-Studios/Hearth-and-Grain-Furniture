@@ -23,12 +23,12 @@ export function HeroSection() {
         {/* Background Image with warm editorial grade */}
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format,compress&fit=crop&w=960&q=70&fm=webp"
+            src="/images/hero.webp"
             alt="Warm contemporary living room interior with Hearth & Grain designer furniture"
             fill
             priority
             fetchPriority="high"
-            sizes="(max-width: 768px) 100vw, 960px"
+            sizes="(max-width: 768px) 100vw, 1080px"
             className="object-cover object-center brightness-90"
           />
           {/* Subtle gradient overlays for contrast and luxury warm mood */}
