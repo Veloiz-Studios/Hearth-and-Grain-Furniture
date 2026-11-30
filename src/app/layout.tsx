@@ -54,6 +54,12 @@ export const metadata: Metadata = {
     description:
       "Thoughtfully selected furniture for beautiful, comfortable and inspiring living spaces.",
   },
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/icon.svg",
+  },
 };
 
 export const viewport: Viewport = {

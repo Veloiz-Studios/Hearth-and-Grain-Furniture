@@ -47,14 +47,37 @@ export function Footer() {
                 wardrobes, designed for everyday moments.
               </p>
 
-              <div className="pt-2">
+              <div className="pt-2 flex flex-col sm:flex-row sm:items-center gap-3">
                 <button
                   onClick={onWhatsAppClick}
-                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-sm bg-walnut hover:bg-walnut-light text-white text-xs font-semibold tracking-wider uppercase transition shadow-sm"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-sm bg-walnut hover:bg-walnut-light text-white text-xs font-semibold tracking-wider uppercase transition shadow-sm w-fit"
                 >
                   <MessageSquare className="w-4 h-4" />
                   <span>Enquire on WhatsApp</span>
                 </button>
+
+                <div className="flex items-center gap-2 pt-1 sm:pt-0">
+                  <a
+                    href={siteConfig.socials.instagram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram"
+                    className="p-2 rounded bg-espresso-light text-sand/80 hover:text-white hover:bg-walnut/60 transition border border-walnut/30"
+                    title="Instagram"
+                  >
+                    <Instagram className="w-4 h-4" />
+                  </a>
+                  <a
+                    href={siteConfig.socials.facebook}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook"
+                    className="p-2 rounded bg-espresso-light text-sand/80 hover:text-white hover:bg-walnut/60 transition border border-walnut/30"
+                    title="Facebook"
+                  >
+                    <Facebook className="w-4 h-4" />
+                  </a>
+                </div>
               </div>
             </div>
 
@@ -154,8 +177,8 @@ export function Footer() {
           </div>
 
           {/* Bottom Bar: Copyright & Agency Attribution */}
-          <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sand/70">
-            <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-6">
+          <div className="pt-8 pb-12 sm:pb-4 sm:pr-28 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sand/70">
+            <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-6 text-center sm:text-left">
               <p>
                 &copy; {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
               </p>
@@ -173,24 +196,23 @@ export function Footer() {
               </p>
             </div>
 
-            <div className="flex items-center space-x-4">
+            <div className="flex items-center space-x-3 text-xs text-sand/70">
               <a
                 href={siteConfig.socials.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Instagram"
-                className="p-1.5 rounded hover:text-white transition"
+                className="hover:text-white transition hover:underline underline-offset-2"
               >
-                <Instagram className="w-4 h-4" />
+                Instagram
               </a>
+              <span>•</span>
               <a
                 href={siteConfig.socials.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Facebook"
-                className="p-1.5 rounded hover:text-white transition"
+                className="hover:text-white transition hover:underline underline-offset-2"
               >
-                <Facebook className="w-4 h-4" />
+                Facebook
               </a>
             </div>
           </div>
