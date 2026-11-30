@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Plus_Jakarta_Sans } from "next/font/google";
-import ReactDOM from "react-dom";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -75,12 +74,17 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  ReactDOM.preconnect("https://images.unsplash.com");
-  ReactDOM.prefetchDNS("https://images.unsplash.com");
-
   return (
     <html lang="en" className={`${serifFont.variable} ${sansFont.variable}`}>
       <head>
+        <link rel="preconnect" href="https://images.unsplash.com" />
+        <link rel="dns-prefetch" href="https://images.unsplash.com" />
+        <link
+          rel="preload"
+          as="image"
+          href="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format,compress&fit=crop&w=960&q=70&fm=webp"
+          fetchPriority="high"
+        />
         <meta
           name="description"
           content="Thoughtfully selected furniture for beautiful, comfortable and inspiring living spaces. Explore contemporary living, bedroom, dining, and custom home furnishing in Pune."
