@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { HeroSection } from "@/components/home/HeroSection";
 import { IntroSection } from "@/components/home/IntroSection";
 import { CategoryGrid } from "@/components/home/CategoryGrid";
@@ -6,17 +5,6 @@ import { FeaturedProducts } from "@/components/home/FeaturedProducts";
 import { LifestyleShowcase } from "@/components/home/LifestyleShowcase";
 import { ValueProps } from "@/components/home/ValueProps";
 import { ShowroomCTA } from "@/components/home/ShowroomCTA";
-
-export const metadata: Metadata = {
-  title: "Hearth & Grain | Premium Furniture Showroom Pune",
-  description:
-    "Thoughtfully selected furniture for beautiful, comfortable and inspiring living spaces. Explore contemporary living, bedroom, dining, and custom home furnishing in Pune.",
-  openGraph: {
-    title: "Hearth & Grain | Premium Furniture Showroom Pune",
-    description:
-      "Thoughtfully selected furniture for beautiful, comfortable and inspiring living spaces. Explore contemporary living, bedroom, dining, and custom home furnishing in Pune.",
-  },
-};
 
 export default function HomePage() {
   return (

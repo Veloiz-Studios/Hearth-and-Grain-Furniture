@@ -209,7 +209,7 @@ export default function ContactPage() {
 
                   <button
                     onClick={onDirectWhatsApp}
-                    className="flex items-center justify-center gap-2 py-3 px-4 rounded-sm bg-[#128C7E] hover:bg-[#0e7065] text-xs font-semibold text-white transition shadow-sm"
+                    className="flex items-center justify-center gap-2 py-3 px-4 rounded-sm bg-[#075E54] hover:bg-[#054c44] text-xs font-semibold text-white transition shadow-sm"
                   >
                     <MessageSquare className="w-4 h-4" />
                     <span>WhatsApp Chat</span>

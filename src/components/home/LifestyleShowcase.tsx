@@ -8,19 +8,19 @@ const SHOWCASES = [
   {
     title: "Contemporary Living Room",
     subtitle: "Tactile Belgian linens, natural light, and sculpted walnut tables.",
-    image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=75",
+    image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format,compress&fit=crop&w=720&q=70&fm=webp",
     link: "/collections?filter=sofas-seating",
   },
   {
     title: "Minimal Serene Bedroom",
     subtitle: "Low platform white oak beds accented with warm earthy neutrals.",
-    image: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=75",
+    image: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format,compress&fit=crop&w=720&q=70&fm=webp",
     link: "/collections?filter=beds-bedroom",
   },
   {
     title: "Elegant Gathering Dining",
     subtitle: "Handcrafted solid American walnut tables celebrating organic grain.",
-    image: "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=800&q=75",
+    image: "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format,compress&fit=crop&w=720&q=70&fm=webp",
     link: "/collections?filter=dining",
   },
 ];
